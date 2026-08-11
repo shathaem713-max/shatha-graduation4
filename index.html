@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة تخرج شذا 🎓</title>
+    
+    <!-- خطوط جوجل العربية الفاخرة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@700&family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- ملف التصميم -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شاشة غلاف البداية -->
+<div id="welcomeCover" class="welcome-cover">
+    <div class="cover-content">
+        <!-- يمكنك تغيير cover.jpg باسم صورة الغلاف الخاصة بك -->
+        <img src="cover.png" alt="غلاف الدعوة" class="cover-image" onerror="this.src='https://via.placeholder.com/320x450?text=انقر+لفتح+الدعوة'">
+        <div class="click-hint">
+            <span class="sparkle"></span>
+            <p>انقر لفتح الدعوة</p>
+        </div>
+    </div>
+</div>
+
+    <!-- ملف الصوت في الخلفية -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="song.mp3.mp3" type="audio/mpeg">
+        متصفحك لا يدعم تشغيل الصوت.
+    </audio>
+
+    <!-- زر الموسيقى العائم -->
+    <div class="music-toggle" id="musicToggle" title="تشغيل / إيقاف الموسيقى">
+        <span id="musicIcon" class="music-icon">🎵</span>
+    </div>
+
+    <!-- البطاقة الرئيسية بتأثير الزجاج -->
+    <main class="main-container">
+        <div class="main-card">
+            
+            <!-- الشعار الذهبي بالحرف الأول S -->
+            <div class="monogram-wrapper">
+                <div class="monogram">Sh</div>
+                <span class="monogram-year">2026</span>
+            </div>
+
+            <!-- 1. قسم العنوان والرئيسية -->
+            <section class="section header-section fade-up-1">
+                <div class="chandel-icon">
+                    <img src="icon3.png" alt="أيقونة التخرج" class="custom-icon">
+                </div>
+                <p class="subtitle">بخالص الحب والتقدير أتشرف بدعوتكم</p>
+                <h2 class="event-type">لحفل تخرج ابنتي</h2>
+                <h1 class="bride-name">شذا</h1>
+            </section>
+
+            <div class="divider">
+                <img src="icon3.png" alt="قبعة تخرج" class="divider-icon">
+            </div>
+
+            <!-- 2. قسم نص الدعوة -->
+            <section class="section invitation-section fade-up-2">
+                <h3 class="section-title">فرحتنا اكتملت</h3>
+                <p class="invitation-text">
+                    يسرنا ويسعدنا مشاركتكم لنا فرحتنا بمناسبة تخرج ابنتنا الغالية، وحضوركم يزيد من فرحتنا بهجة وسروراً.
+                </p>
+            </section>
+
+         
+
+            <!-- 4. قسم العداد التنازلي -->
+            <section class="section timer-section fade-up-4">
+                <h3 class="section-title">المتبقي على اليوم الموعود</h3>
+                <div class="countdown" id="countdown">
+                    <div class="time-box"><span id="days">00</span><label>يوم</label></div>
+                    <div class="time-box"><span id="hours">00</span><label>ساعة</label></div>
+                    <div class="time-box"><span id="minutes">00</span><label>دقيقة</label></div>
+                    <div class="time-box"><span id="seconds">00</span><label>ثانية</label></div>
+                </div>
+            </section>
+
+            <!-- 5. قسم تفاصيل المكان ورؤية الموقع -->
+            <section class="section location-section fade-up-5">
+                <h3 class="section-title">موعد ومكان الحفل</h3>
+                <div class="details-list">
+                    <div class="detail-item">
+                        <img src="icon2.png" alt="التاريخ" class="detail-icon">
+                        <p>يوم الجمعة | 14 . 8 . 2026</p>
+                    </div>
+                    <div class="detail-item">
+                        <img src="icon4.png" alt="الوقت" class="detail-icon">
+                        <p>من الساعة 3:00 مساءً حتى 5:00 مساءً</p>
+                    </div>
+                    <div class="detail-item">
+                        <img src="icon1.png" alt="المكان" class="detail-icon">
+                        <p>في قاعات فينيسيا </p>
+                    </div>
+                </div>
+                
+                <a href="https://www.google.com/maps/place/%D9%82%D8%A7%D8%B9%D8%A7%D8%AA+%D9%81%D9%8A%D9%86%D9%8A%D8%B3%D9%8A%D8%A7%E2%80%AD/@31.9007749,35.8944625,18.96z/data=!4m12!1m5!3m4!2zMzHCsDU0JzAyLjEiTiAzNcKwNTMnNDEuNiJF!8m2!3d31.90059!4d35.8948833!3m5!1s0x151ca740b50237b3:0x84d6d3c837dfc855!8m2!3d31.9000613!4d35.8946182!16s%2Fg%2F11c523g5h1?hl=en&entry=ttu&g_ep=EgoyMDI2MDgwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="action-btn map-btn">
+                    <span>رؤية الموقع (Google Maps)</span>
+                </a>
+            </section>
+
+            <!-- 6. قسم تأكيد الحضور (RSVP) -->
+            <section class="section rsvp-section fade-up-6">
+                <h3 class="section-title">تأكيد الحضور</h3>
+                <p class="invitation-text">يسعدنا تأكيد حضوركم عبر الواتساب لتجهيز استقبالكم بأفضل صورة</p>
+                <a href="https://wa.me/962797824232?text=أؤكد%20حضور%20حفل%20تخرج%20شذا" target="_blank" class="action-btn rsvp-btn">
+                    <span>تأكيد الحضور عبر الواتساب</span>
+                </a>
+            </section>
+               <!-- 3. قسم معرض الصور -->
+            <section class="section gallery-section fade-up-3">
+                <h3 class="section-title"></h3>
+                <div class="photo-gallery">
+                  
+                    <div class="photo-card">
+                        <img src="photo2.jpg" alt="صورة التخرج 2" onerror="this.src='https://via.placeholder.com/300x200?text=صورة+التخرج+2'">
+                    </div>
+                </div>
+            </section>
+            <!-- تذييل البطاقة -->
+            <footer class="footer section">
+                <p class="closing-text">حضوركم يكتمل به أنسنا ويسعدنا </p>
+            </footer>
+
+        </div>
+    </main>
+
+    <script src="java.js"></script>
+</body>
+</html>

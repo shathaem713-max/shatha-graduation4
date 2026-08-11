@@ -1,0 +1,488 @@
+/* ==========================================
+   1. المتغيرات العامة والألوان الفاخرة
+   ========================================== */
+:root {
+    --primary-gold: #c5a059;
+    --gold-light: #e6ca94;
+    --dark-text: #2c2c2c;
+    --light-text: #666666;
+    --glass-bg: rgba(255, 255, 255, 0.82);
+    --glass-border: rgba(197, 160, 89, 0.35);
+    --shadow-soft: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    color: var(--dark-text);
+    background: #fdfbf7 url('https://www.transparenttextures.com/patterns/cubes.png');
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 15px;
+    direction: rtl;
+}
+
+/* ==========================================
+   2. الحاوية الرئيسية والكرت الزجاجي
+   ========================================== */
+.main-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.main-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 35px 20px;
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ==========================================
+   3. الشعار الذهبي (Monogram)
+   ========================================== */
+.monogram-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.monogram {
+    width: 60px;
+    height: 60px;
+    border: 1.5px solid var(--primary-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Amiri', serif;
+    font-size: 2rem;
+    color: var(--primary-gold);
+    background: rgba(255, 255, 255, 0.5);
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(197, 160, 89, 0.15);
+}
+
+.monogram-year {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--primary-gold);
+    letter-spacing: 2px;
+    margin-top: 4px;
+    font-weight: 700;
+}
+
+/* ==========================================
+   4. النصوص والهيدر
+   ========================================== */
+.custom-icon {
+    width: 45px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: var(--light-text);
+    margin-bottom: 5px;
+}
+
+.event-type {
+    font-size: 1.1rem;
+    color: var(--primary-gold);
+    margin-bottom: 5px;
+}
+
+.bride-name {
+    font-family: 'Aref Ruqaa', 'Amiri', serif;
+    font-size: 3.2rem;
+    color: var(--primary-gold);
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.invitation-text {
+    font-size: 0.95rem;
+    color: var(--light-text);
+    line-height: 1.8;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 1.1rem;
+    color: var(--primary-gold);
+    margin-bottom: 15px;
+    font-family: 'Amiri', serif;
+}
+
+.divider {
+    margin: 1px 0;
+}
+
+.divider-icon {
+    width: 100px;
+    height: 500;
+    opacity: 0.85;
+}
+
+/* ==========================================
+   5. معرض الصور (تعديل الحجم، البوردر والترتيب)
+   ========================================== */
+.photo-gallery {
+    display: flex;
+    flex-direction: column; /* ترتيب متسلسل تحت بعض */
+    align-items: center;    /* توسيط في منتصف الشاشة */
+    gap: 20px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.photo-card {
+    width: 80%;
+    max-width: 270px;       /* حجم متناسق غير كبير ولا صغير */
+    border-radius: 20px;    /* بوردر مائل وناعم */
+    overflow: hidden;
+    border: 2px solid rgba(197, 160, 89, 0.4); /* إطار ذهبي مائل */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    background: #ffffff;
+    padding: 6px;           /* برواز داخلي محاذي للصورة */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(197, 160, 89, 0.2);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+}
+
+/* ==========================================
+   6. العداد التنازلي
+   ========================================== */
+.timer-section {
+    margin: 25px 0;
+    background: rgba(197, 160, 89, 0.05);
+    padding: 18px 10px;
+    border-radius: 18px;
+    border: 1px dashed var(--glass-border);
+}
+
+.countdown {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 55px;
+}
+
+.time-box span {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-gold);
+    font-family: 'Amiri', serif;
+}
+
+.time-box label {
+    font-size: 0.75rem;
+    color: var(--light-text);
+    margin-top: 2px;
+}
+
+/* ==========================================
+   7. التفاصيل والأزرار (Map & RSVP)
+   ========================================== */
+.details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.65);
+    padding: 10px 15px;
+    border-radius: 14px;
+    border: 1px solid rgba(197, 160, 89, 0.18);
+    gap: 12px;
+    text-align: right;
+}
+
+.detail-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.detail-item p {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.action-btn {
+    display: block;
+    width: 100%;
+    padding: 13px 0;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.map-btn {
+    background: var(--primary-gold);
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(197, 160, 89, 0.25);
+    margin-top: 10px;
+}
+
+.rsvp-btn {
+    background: #25d366; /* لون الواتساب الناعم */
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(37, 211, 102, 0.25);
+    margin-top: 12px;
+}
+
+.map-btn:hover, .rsvp-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+.rsvp-section {
+    margin-top: 25px;
+}
+
+/* ==========================================
+   8. التذييل والزر العائم
+   ========================================== */
+.footer {
+    margin-top: 25px;
+}
+
+.closing-text {
+    font-family: 'Amiri', serif;
+    font-size: 1.1rem;
+    color: var(--primary-gold);
+}
+
+.music-toggle {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 48px;
+    height: 48px;
+    background: var(--primary-gold);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.music-icon {
+    font-size: 1.2rem;
+    display: inline-block;
+}
+
+.music-toggle.playing .music-icon {
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ==========================================
+   9. حركات ظهور الأقسام (Scroll Reveal)
+   ========================================== */
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ==========================================
+   تأثيرات انميشن الكلمات والنصوص
+   ========================================== */
+
+/* 1. انميشن خاص بـ "اسم الخريجة" (ظهور وتكبير ناعم) */
+.bride-name {
+    animation: zoomInText 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    display: inline-block;
+}
+
+@keyframes zoomInText {
+    0% {
+        opacity: 0;
+        transform: scale(0.6) translateY(10px);
+        filter: blur(8px); /* ضبابية خفيفة في البداية */
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* 2. انميشن العناوين والعبارات الفاخرة */
+.subtitle, .event-type, .section-title {
+    animation: textFadeUp 1.2s ease-out forwards;
+}
+
+@keyframes textFadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 3. تأخير زمني خفيف لظهور الكلمات بالترتيب (تتابع أنيق) */
+.subtitle {
+    animation-delay: 0.2s;
+}
+.event-type {
+    animation-delay: 0.4s;
+}
+.word-animation span {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(10px);
+    animation: showWord 0.4s ease forwards;
+}
+
+@keyframes showWord {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.word-animation span:nth-child(1)  { animation-delay: 0.1s; }
+.word-animation span:nth-child(2)  { animation-delay: 0.25s; }
+.word-animation span:nth-child(3)  { animation-delay: 0.4s; }
+.word-animation span:nth-child(4)  { animation-delay: 0.55s; }
+.word-animation span:nth-child(5)  { animation-delay: 0.7s; }
+.word-animation span:nth-child(6)  { animation-delay: 0.85s; }
+.word-animation span:nth-child(7)  { animation-delay: 1.0s; }
+.word-animation span:nth-child(8)  { animation-delay: 1.15s; }
+.word-animation span:nth-child(9)  { animation-delay: 1.3s; }
+.word-animation span:nth-child(10) { animation-delay: 1.45s; }
+.word-animation span:nth-child(11) { animation-delay: 1.6s; }
+.word-animation span:nth-child(12) { animation-delay: 1.75s; }
+.word-animation span:nth-child(13) { animation-delay: 1.9s; }
+.word-animation span:nth-child(14) { animation-delay: 2.05s; }
+.word-animation span:nth-child(15) { animation-delay: 2.2s; }
+.invitation-text .word {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.invitation-text .word.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ==========================================
+   شاشة الغلاف للبداية (Welcome Cover)
+   ========================================== */
+.welcome-cover {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(253, 251, 247, 0.98);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* لضمان تغطية الصفحة بالكامل */
+    cursor: pointer;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.cover-content {
+    text-align: center;
+    padding: 20px;
+    max-width: 340px;
+}
+
+.cover-image {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    border-radius: 20px;
+    border: 2px solid var(--primary-gold, #c5a059);
+    box-shadow: 0 15px 35px rgba(197, 160, 89, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.cover-content:hover .cover-image {
+    transform: scale(1.03);
+}
+
+.click-hint {
+    margin-top: 20px;
+    color: var(--primary-gold, #c5a059);
+    font-weight: 600;
+    font-size: 1.05rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.9; }
+    50% { transform: scale(1.08); opacity: 1; }
+}
+
+/* كلاس إخفاء الغلاف */
+.welcome-cover.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
